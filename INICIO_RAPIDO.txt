@@ -1,0 +1,160 @@
+═════════════════════════════════════════════════════════════════════════════════
+  SISTEMA DE DETECCIÓN DE DAÑOS EN PAVIMENTO - GUÍA RÁPIDA DE INICIO
+═════════════════════════════════════════════════════════════════════════════════
+
+ARCHIVOS INCLUIDOS:
+───────────────────────────────────────────────────────────────────────────────
+✓ app.py                           → Servidor Python/Flask (motor principal)
+✓ index.html                        → Interfaz web (lo que verás en navegador)
+✓ requirements.txt                  → Dependencias Python necesarias
+✓ README.md                         → Documentación técnica detallada
+✓ Cloud_Architect_Documentation.docx → Sección Cloud Architect (Word)
+✓ INICIO_RAPIDO.txt                 → Este archivo
+
+
+PASO 1: PREPARAR EL ENTORNO
+───────────────────────────────────────────────────────────────────────────────
+
+Asegúrate de tener Python 3.8+ instalado:
+
+    Abre CMD o Terminal y ejecuta:
+    python --version
+
+Si no tienes Python, descárgalo desde: https://www.python.org/
+
+
+PASO 2: INSTALAR DEPENDENCIAS
+───────────────────────────────────────────────────────────────────────────────
+
+1. Abre CMD o Terminal en la carpeta del proyecto
+2. Ejecuta:
+
+    pip install -r requirements.txt
+
+   Espera a que instale:
+   - Flask (servidor web)
+   - flask-cors (manejo de CORS)
+   - requests (cliente HTTP)
+   - Pillow (procesamiento de imágenes)
+
+
+PASO 3: INICIAR EL SERVIDOR
+───────────────────────────────────────────────────────────────────────────────
+
+En la misma carpeta, ejecuta:
+
+    python app.py
+
+Deberías ver algo como:
+    
+    Iniciando servidor en http://localhost:5000
+    Abre index.html en tu navegador
+     * Running on http://127.0.0.1:5000
+
+✓ Si ves esto, ¡El servidor está corriendo!
+
+
+PASO 4: USAR LA APLICACIÓN
+───────────────────────────────────────────────────────────────────────────────
+
+Opción A (Recomendado - Más fácil):
+    1. En la misma carpeta, busca index.html
+    2. Haz doble clic en index.html
+    3. Se abrirá en tu navegador automáticamente
+
+Opción B (Alternativa):
+    1. Abre tu navegador (Chrome, Firefox, Edge, Safari)
+    2. Ve a: http://localhost:5000
+    3. Si ves "Servidor de análisis... - Running" ✓ está bien
+
+
+PASO 5: ANALIZAR UNA IMAGEN
+───────────────────────────────────────────────────────────────────────────────
+
+1. Haz clic en el área "Sube una imagen" o arrastra una imagen
+2. Selecciona una foto de una calle/pavimento
+3. Haz clic en "Analizar Imagen"
+4. Espera 2-5 segundos
+
+RESULTADO: Verás uno de estos:
+    🟢 VERDE "Lisa"   → Pavimento en buen estado
+    🔴 ROJO "Bache"   → Se detectó un bache
+    🟡 AMARILLO "Grieta" → Se detectó una grieta
+    + % de confianza
+
+5. Haz clic en "Limpiar" para analizar otra imagen
+
+
+PASO 6: DETENER EL SERVIDOR
+───────────────────────────────────────────────────────────────────────────────
+
+En la terminal/CMD donde corre el servidor, presiona:
+    CTRL + C
+
+
+SOLUCIÓN DE PROBLEMAS
+───────────────────────────────────────────────────────────────────────────────
+
+❌ "ModuleNotFoundError: No module named 'flask'"
+   → Ejecuta: pip install -r requirements.txt
+
+❌ "Port 5000 already in use"
+   → Ese puerto está ocupado. Edita app.py última línea:
+     Cambia: app.run(debug=True, port=5000, ...)
+     Por: app.run(debug=True, port=5001, ...)
+
+❌ "La imagen no se analiza"
+   → Verifica que el servidor esté corriendo (Paso 3)
+   → Intenta con una imagen diferente
+   → Asegúrate que sea un formato válido (JPG, PNG, GIF, WebP)
+
+❌ "CORS blocked" / "Error del servidor"
+   → El servidor debe estar corriendo en otra terminal
+   → No cierres la terminal del servidor mientras usas la web
+
+
+INFORMACIÓN DE LA SOLUCIÓN
+───────────────────────────────────────────────────────────────────────────────
+
+Sustentado por:
+  • Ledy Muñoz Rodríguez (2024-2569)
+  • Ivana Encarnación De Ortiz (2023-1818)
+  • Rossnery Shantal Fidel Santos (2025-0973)
+
+Docente: Ramón Emmanuel Álvarez Santana
+Materia: Inteligencia Artificial
+Tema: Proyecto de IA - Daños en el Pavimento
+
+Año: 2024-2025
+Lugar: Santo Domingo Norte
+
+
+CARACTERÍSTICAS TÉCNICAS
+───────────────────────────────────────────────────────────────────────────────
+
+✓ Motor IA: Azure Custom Vision (Iteration 7)
+✓ Precisión: 66.7% general | 81.3% en baches | 50% en grietas
+✓ Interfaz: HTML/CSS/JavaScript responsive
+✓ Servidor: Python/Flask (gestiona CORS)
+✓ Tiempo de análisis: 2-5 segundos por imagen
+✓ Tamaño máximo de imagen: ~10 MB
+✓ Formatos soportados: JPG, PNG, GIF, WebP
+
+
+DOCUMENTACIÓN COMPLETA
+───────────────────────────────────────────────────────────────────────────────
+
+Para documentación técnica detallada, abre:
+    → README.md (texto con todas las instrucciones)
+    → Cloud_Architect_Documentation.docx (Documento Word profesional)
+
+
+¡LISTO PARA EMPEZAR!
+───────────────────────────────────────────────────────────────────────────────
+
+¿Tienes dudas? Revisa:
+1. README.md para información técnica detallada
+2. Cloud_Architect_Documentation.docx para arquitectura del sistema
+3. El código en app.py y index.html está bien comentado
+
+═════════════════════════════════════════════════════════════════════════════════
