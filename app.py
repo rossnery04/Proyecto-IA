@@ -10,7 +10,7 @@ CORS(app)
 
 # Credenciales Azure Custom Vision
 PREDICTION_URL = "https://cvproyectoia-prediction.cognitiveservices.azure.com/customvision/v3.0/Prediction/34de64de-a78d-4bf1-ab5a-5d594546038c/detect/iterations/Iteration7/image"
-PREDICTION_KEY = "BvJCrLtRPXo0iMnWotLZs2w9MNPQBD3auNoAY49cpDTw59TWzJWBJQQJ99CDACYeBjFXJ3w3AAAIACOGUtyQ"
+PREDICTION_KEY = "TU_API_KEY"
 
 @app.route('/')
 def index():
